@@ -1,0 +1,94 @@
+<html lang="id">
+width: 80px;
+height: 2px;
+background: #c2a26c;
+margin: 20px auto;
+}
+.text {
+font-size: 16px;
+line-height: 1.8;
+margin: 20px 0;
+}
+.highlight {
+font-weight: 600;
+font-size: 18px;
+}
+.box {
+border: 1px solid #ddd;
+padding: 20px;
+margin-top: 30px;
+border-radius: 12px;
+background: #fff;
+}
+.footer {
+margin-top: 40px;
+font-size: 14px;
+color: #666;
+}
+.reveal {
+margin-top: 30px;
+font-size: 20px;
+font-weight: bold;
+color: #b12a2a;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="subtitle">Undangan Spesial</div>
+<div class="title">Arbocorporonjing</div>
+
+
+<div class="divider"></div>
+
+
+<div class="text">
+Dengan penuh rasa syukur dan kebahagiaan,
+kami mengundang Bapak / Ibu / Saudara / Sahabat
+untuk hadir dalam acara istimewa kami.
+</div>
+
+
+<div class="box">
+<div class="highlight">Hari / Tanggal</div>
+<div>Kamis, 15 Januari 2026</div>
+<br>
+<div class="highlight">Waktu</div>
+<div>21.00 WIB – selesai</div>
+<br>
+<div class="highlight">Tempat</div>
+<div>Restaurant 2#119</div>
+</div>
+
+
+<div class="divider"></div>
+
+
+<div class="text">
+Merupakan suatu kehormatan dan kebahagiaan bagi kami
+apabila Anda berkenan hadir dan menikmati kebersamaan
+pada acara tersebut.
+</div>
+
+
+<div class="reveal">
+⚠️火锅⚠️<br><br>
+牛肉😭<br>
+Eat Together 🍻🍽️
+</div>
+
+
+<div class="text">
+Tidak ada mahar.<br>
+Tidak ada pelaminan.<br>
+Yang ada: perut kenyang dan tawa kebahagiaan.
+</div>
+
+
+<div class="footer">
+Hormat kami,<br>
+<strong>Arbocorrosion</strong>
+</div>
+</div>
+</body>
+</html>
